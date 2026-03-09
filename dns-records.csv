@@ -1,0 +1,5 @@
+# Cloudflare DNS Import File
+# usdnbdj.com - Import this file in Cloudflare Dashboard
+
+TYPE=CNAME,NAME=@,CONTENT=usdnbdj-com.pages.dev,PROXIED=true
+TYPE=CNAME,NAME=www,CONTENT=usdnbdj-com.pages.dev,PROXIED=true

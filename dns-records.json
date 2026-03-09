@@ -1,0 +1,16 @@
+{
+  "dns_records": [
+    {
+      "type": "CNAME",
+      "name": "usdnbdj.com",
+      "content": "usdnbdj-com.pages.dev",
+      "proxied": true
+    },
+    {
+      "type": "CNAME", 
+      "name": "www.usdnbdj.com",
+      "content": "usdnbdj-com.pages.dev",
+      "proxied": true
+    }
+  ]
+}

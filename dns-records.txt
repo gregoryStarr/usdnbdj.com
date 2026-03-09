@@ -1,0 +1,18 @@
+DNS RECORDS FOR usdnbdj.com
+============================
+
+Record 1:
+- Type: CNAME
+- Name: @
+- Content: usdnbdj-com.pages.dev
+- Proxy: Proxied (orange cloud)
+
+Record 2:
+- Type: CNAME  
+- Name: www
+- Content: usdnbdj-com.pages.dev
+- Proxy: Proxied (orange cloud)
+
+---
+
+PAGES DEV URL: https://usdnbdj-com.pages.dev

@@ -5,16 +5,16 @@
   --color-primary: #0EA5E9;
   --color-secondary: #38BDF8;
   --color-cta: #F97316;
-  --color-background: #F0F9FF;
-  --color-text: #0C4A6E;
+  --color-background: #0f172a;
+  --color-text: #e2e8f0;
 }
 
 :root {
   font-family: 'Outfit', system-ui, sans-serif;
   line-height: 1.5;
   font-weight: 400;
-  color: #0C4A6E;
-  background-color: #F0F9FF;
+  color: #e2e8f0;
+  background-color: #0f172a;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
